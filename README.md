@@ -1,8 +1,8 @@
-CNN Image Classification with PyTorch (CIFAR-100)
+**CNN Image Classification with PyTorch (CIFAR-100)**
 
 This project implements a Convolutional Neural Network (CNN) using PyTorch to classify images from the CIFAR-100 dataset. The model is trained and evaluated on GPU (if available) and demonstrates a full deep-learning pipeline: data loading, preprocessing, model definition, training, and testing.
 
-📌 Project Overview
+**📌 Project Overview**
 
 Dataset: CIFAR-100 (100 image classes, 32×32 RGB images)
 
@@ -14,7 +14,7 @@ Task: Multi-class image classification
 
 Hardware Support: CUDA (GPU) if available
 
-🧠 Model Architecture
+**🧠 Model Architecture**
 
 The CNN consists of:
 
@@ -37,7 +37,7 @@ Output: 100-class probability scores
 CNN Project.py
 README.md
 
-🧪 Dataset
+**🧪 Dataset**
 
 The CIFAR-100 dataset is automatically downloaded using torchvision.datasets.
 
@@ -49,13 +49,13 @@ Classes: 100
 
 Images are converted to tensors using ToTensor().
 
-⚙️ Requirements
+**⚙️ Requirements**
 
 Install the required dependencies before running the project:
 
 pip install torch torchvision numpy pandas matplotlib
 
-🚀 How to Run
+**🚀 How to Run**
 
 Clone the repository or download the script.
 
@@ -76,7 +76,7 @@ Print training loss per epoch
 
 Evaluate test accuracy at the end
 
-📈 Training Details
+**📈 Training Details**
 
 Batch size (train): 64
 
@@ -90,7 +90,7 @@ Loss function: CrossEntropyLoss
 
 Epochs: 50
 
-📊 Evaluation Metrics
+**📊 Evaluation Metrics**
 
 After training, the model reports:
 
@@ -98,7 +98,7 @@ Test Loss
 
 Overall Classification Accuracy (%)
 
-🖥 Device Handling
+**🖥 Device Handling**
 
 Automatically uses GPU (CUDA) if available
 
